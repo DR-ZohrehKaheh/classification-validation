@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # Project supervisor: Dr. Zohreh Kaheh.
 # Undergraduate project collaborator: Ruihan Sun.
-# Initial student coding was developed with supervisory teaching and improvement guidance.
-"""Technical implementation for the validation code portfolio."""
+# See ATTRIBUTION.md for implementation, supervision and subsequent development credits.
+"""Score new observations with the saved classifier, calibrator and decision threshold."""
 
 from __future__ import annotations
 

@@ -1,6 +1,6 @@
 # Project supervisor: Dr. Zohreh Kaheh.
 # Undergraduate project collaborator: Ruihan Sun.
-# Initial student coding was developed with supervisory teaching and improvement guidance.
+# See ATTRIBUTION.md for implementation, supervision and subsequent development credits.
 import sys
 import unittest
 from pathlib import Path
