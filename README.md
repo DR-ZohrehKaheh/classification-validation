@@ -50,7 +50,7 @@ The scoring output contains the calibrated score in `wildfire_probability` and t
 
 Kaheh, Z., & Sun, R. (2026). *Classification Validation, Calibration and Batch Scoring* (Version snapshot-4bb79b1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.23312435
 
-[GitHub citation](CITATION.cff) · [BibTeX](CITATION.bib) · [Archived source commit](https://github.com/DR-ZohrehKaheh/classification-validation/tree/4bb79b1124508c87848dcefc192387d55ce9acb6) · [Archive checksums](ZENODO_DEPOSIT.md)
+[GitHub citation](CITATION.cff) · [BibTeX](CITATION.bib) · [Archive details and checksums](ZENODO_DEPOSIT.md)
 
 Include the commit identifier when citing a later revision. See [reuse terms](LICENSE_STATUS.md) and [contribution requirements](CONTRIBUTOR_RIGHTS.md).
 

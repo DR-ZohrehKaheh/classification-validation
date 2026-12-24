@@ -2,7 +2,7 @@
 
 Kaheh, Z., & Sun, R. (2026). *Classification Validation, Calibration and Batch Scoring* (Version snapshot-4bb79b1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.23312435
 
-[Zenodo record](https://zenodo.org/records/23312435) · [Source at publication](https://github.com/DR-ZohrehKaheh/classification-validation/tree/4bb79b1124508c87848dcefc192387d55ce9acb6) · [All versions](https://doi.org/10.5281/zenodo.23312434)
+[Zenodo record](https://zenodo.org/records/23312435) · [All versions](https://doi.org/10.5281/zenodo.23312434)
 
 Zenodo published this snapshot on 12 October 2026. The version DOI above identifies the files at commit `4bb79b1124508c87848dcefc192387d55ce9acb6`. The [CFF](CITATION.cff) and [BibTeX](CITATION.bib) files on the default branch include the DOI registered after deposit.
 
