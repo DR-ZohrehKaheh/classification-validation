@@ -1,4 +1,5 @@
 # Project supervisor: Dr. Zohreh Kaheh.
+# Python 3.12 dependencies for training, calibration and batch scoring.
 joblib==1.5.3
 matplotlib==3.10.8
 numpy==2.3.5

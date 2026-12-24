@@ -21,6 +21,7 @@ def main():
     threads = int(os.environ.get('PORTFOLIO_NUM_THREADS', '1'))
     if threads < 1:
         raise ValueError('PORTFOLIO_NUM_THREADS must be positive')
+    # Child processes inherit these limits for OpenMP and BLAS operations.
     for name in ['OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'MKL_NUM_THREADS']:
         os.environ[name] = str(threads)
     source = Path(__file__).resolve().parent
