@@ -44,7 +44,7 @@ The scoring output contains the calibrated score in `wildfire_probability` and t
 
 ## Continuous checks
 
-[GitHub Actions](https://github.com/DR-ZohrehKaheh/classification-validation/actions/workflows/checks.yml) runs four unit tests covering positive-class metrics, expected calibration error, the decision threshold and finite logit values at the probability limits. The full pipeline requires the input CSV described above.
+The [GitHub Actions workflow](.github/workflows/checks.yml) runs four unit tests covering positive-class metrics, expected calibration error, the decision threshold and finite logit values at the probability limits. The full pipeline requires the input CSV described above.
 
 ## Citation
 
