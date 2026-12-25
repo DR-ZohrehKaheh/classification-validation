@@ -54,7 +54,7 @@ The scoring output contains the calibrated score in `wildfire_probability` and t
 
 ## Continuous checks
 
-The [GitHub Actions workflow](.github/workflows/checks.yml) runs four unit tests covering positive-class metrics, expected calibration error, the decision threshold and finite logit values at the probability limits. The full pipeline requires the input CSV described above.
+The [GitHub Actions workflow](.github/workflows/checks.yml) runs four unit tests covering positive-class metrics, expected calibration error, the decision threshold and finite logit values at the probability limits. It also runs the synthetic preview and checks that all 120 saved-model scores and decisions match the in-memory results. The full pipeline requires the input CSV described above.
 
 ## Citation
 
