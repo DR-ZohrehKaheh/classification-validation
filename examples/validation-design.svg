@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 490" width="760" height="490" role="img" aria-labelledby="title" font-family="Arial, Helvetica, sans-serif"><title id="title">How should a classifier be tested? / WILDFIRE LABELS   /   FOUR EVALUATION DESIGNS</title>
+<rect x="0" y="0" width="760" height="490" rx="0" fill="#ffffff"/>
+<rect x="0" y="0" width="7" height="490" rx="0" fill="#007972"/>
+<text x="34" y="37" fill="#007972" font-size="17" font-weight="700" text-anchor="start">WILDFIRE LABELS   /   FOUR EVALUATION DESIGNS</text>
+<text x="34" y="78" fill="#102f47" font-size="30" font-weight="700" text-anchor="start">How should a classifier be tested?</text>
+<text x="35" y="122" fill="#102f47" font-size="20" font-weight="700" text-anchor="start">Random</text>
+<rect x="35" y="141" width="25" height="19" rx="2" fill="#007972"/>
+<rect x="63" y="141" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="91" y="141" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="119" y="141" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="147" y="141" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="35" y="163" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="63" y="163" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="91" y="163" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="119" y="163" width="25" height="19" rx="2" fill="#007972"/>
+<rect x="147" y="163" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="35" y="185" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="63" y="185" width="25" height="19" rx="2" fill="#007972"/>
+<rect x="91" y="185" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="119" y="185" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="147" y="185" width="25" height="19" rx="2" fill="#daebee"/>
+<text x="216" y="122" fill="#102f47" font-size="20" font-weight="700" text-anchor="start">Time</text>
+<rect x="216" y="141" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="244" y="141" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="272" y="141" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="300" y="141" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="328" y="141" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="216" y="163" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="244" y="163" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="272" y="163" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="300" y="163" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="328" y="163" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="216" y="185" width="25" height="19" rx="2" fill="#007972"/>
+<rect x="244" y="185" width="25" height="19" rx="2" fill="#007972"/>
+<rect x="272" y="185" width="25" height="19" rx="2" fill="#007972"/>
+<rect x="300" y="185" width="25" height="19" rx="2" fill="#007972"/>
+<rect x="328" y="185" width="25" height="19" rx="2" fill="#007972"/>
+<text x="397" y="122" fill="#102f47" font-size="20" font-weight="700" text-anchor="start">Space</text>
+<rect x="397" y="141" width="25" height="19" rx="2" fill="#007972"/>
+<rect x="425" y="141" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="453" y="141" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="481" y="141" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="509" y="141" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="397" y="163" width="25" height="19" rx="2" fill="#007972"/>
+<rect x="425" y="163" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="453" y="163" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="481" y="163" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="509" y="163" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="397" y="185" width="25" height="19" rx="2" fill="#007972"/>
+<rect x="425" y="185" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="453" y="185" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="481" y="185" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="509" y="185" width="25" height="19" rx="2" fill="#daebee"/>
+<text x="578" y="122" fill="#102f47" font-size="20" font-weight="700" text-anchor="start">Time + space</text>
+<rect x="578" y="141" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="606" y="141" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="634" y="141" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="662" y="141" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="690" y="141" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="578" y="163" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="606" y="163" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="634" y="163" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="662" y="163" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="690" y="163" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="578" y="185" width="25" height="19" rx="2" fill="#007972"/>
+<rect x="606" y="185" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="634" y="185" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="662" y="185" width="25" height="19" rx="2" fill="#daebee"/>
+<rect x="690" y="185" width="25" height="19" rx="2" fill="#daebee"/>
+<text x="35" y="237" fill="#465f75" font-size="18" font-weight="400" text-anchor="start">Rows show years. Columns show locations. Teal marks test data (schematic).</text>
+<text x="35" y="283" fill="#102f47" font-size="21" font-weight="700" text-anchor="start">Score calibration</text>
+<text x="35" y="310" fill="#465f75" font-size="18" font-weight="400" text-anchor="start">Synthetic holdout</text>
+<rect x="36" y="338" width="16" height="16" rx="3" fill="#375ca4"/>
+<text x="61" y="352" fill="#465f75" font-size="18" font-weight="600" text-anchor="start">Raw scores</text>
+<rect x="36" y="376" width="16" height="16" rx="3" fill="#007972"/>
+<text x="61" y="390" fill="#465f75" font-size="18" font-weight="600" text-anchor="start">Platt scaling</text>
+<path d="M374 410L690 410" stroke="#daebee" stroke-width="2" fill="none"/>
+<path d="M374 410L374 265" stroke="#daebee" stroke-width="2" fill="none"/>
+<path d="M374 410L690 265" stroke="#adb9c4" stroke-width="2" fill="none"/>
+<polyline fill="none" stroke="#375ca4" stroke-linejoin="round" stroke-width="2" points="401.62,410.00 424.48,410.00 451.83,356.58 485.68,375.88 515.07,396.82 549.20,368.57 573.98,346.56 607.66,358.21 632.67,294.00"/>
+<circle cx="401.6" cy="410.0" r="4" fill="#375ca4"/>
+<circle cx="424.5" cy="410.0" r="4" fill="#375ca4"/>
+<circle cx="451.8" cy="356.6" r="4" fill="#375ca4"/>
+<circle cx="485.7" cy="375.9" r="4" fill="#375ca4"/>
+<circle cx="515.1" cy="396.8" r="4" fill="#375ca4"/>
+<circle cx="549.2" cy="368.6" r="4" fill="#375ca4"/>
+<circle cx="574.0" cy="346.6" r="4" fill="#375ca4"/>
+<circle cx="607.7" cy="358.2" r="4" fill="#375ca4"/>
+<circle cx="632.7" cy="294.0" r="4" fill="#375ca4"/>
+<polyline fill="none" stroke="#007972" stroke-linejoin="round" stroke-width="2" points="397.69,377.45 416.97,370.45 440.30,294.00"/>
+<circle cx="397.7" cy="377.4" r="4" fill="#007972"/>
+<circle cx="417.0" cy="370.5" r="4" fill="#007972"/>
+<circle cx="440.3" cy="294.0" r="4" fill="#007972"/>
+<text x="368" y="432" fill="#465f75" font-size="16" font-weight="400" text-anchor="start">0</text>
+<text x="690" y="432" fill="#465f75" font-size="16" font-weight="400" text-anchor="start">1</text>
+<text x="351" y="270" fill="#465f75" font-size="16" font-weight="400" text-anchor="start">1</text>
+<text x="34" y="467" fill="#465f75" font-size="17" font-weight="400" text-anchor="start">Mean predicted score (x) and observed label share (y) in non-empty score bins.</text>
+</svg>

@@ -15,6 +15,16 @@ Dr Zohreh Kaheh designed and supervised the project, taught the methods and cont
 
 [Run the workflow](#run) · [Verification](VERIFICATION.md) · [Software DOI](https://doi.org/10.5281/zenodo.23312435) · [Reuse terms](LICENSE_STATUS.md)
 
+## Synthetic validation example
+
+![Four holdout designs and score calibration on synthetic observations](examples/validation-design.svg)
+
+The example contains 1,800 artificial observations. On a question about a new area in a future year, the combined design keeps both the area and the year out of training. The test sizes are 360 random, 600 temporal, 360 spatial and 120 combined rows. The plot shows only non-empty bins. Small bins give noisy estimates.
+
+After installing the requirements, run `python -m examples.preview` from the repository root. The [example](examples/preview.py) fits balanced logistic regression on 720 training rows, uses separate blocks for calibration and threshold selection, then compares predictions on the 120 combined holdout rows with the saved-model scoring command. Temporary model files are removed when the example finishes.
+
+The [synthetic CSV](examples/synthetic.csv) is for this small demonstration only. The full workflow below also trains a random forest with a fixed bootstrap sample size of 200,000 and needs at least that many training rows. Artificial labels carry no evidence of real-world wildfire risk.
+
 ## Run
 
 Python 3.12 was used for verification. Create an isolated Python environment, install `requirements.txt`, and run from this directory:
